@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/solutions/layout,_N_T_/solutions/strato-solutions/layout,_N_T_/solutions/strato-solutions/page,_N_T_/solutions/strato-solutions"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/solutions/strato-solutions/__PAGE__",
+    "/solutions/strato-solutions",
+    "/solutions",
+    "/_index",
+    "/_head"
+  ]
+}

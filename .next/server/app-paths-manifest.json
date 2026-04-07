@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about-us/page": "app/about-us/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/page": "app/page.js",
+  "/projects/page": "app/projects/page.js",
+  "/solutions/cyber-solutions/page": "app/solutions/cyber-solutions/page.js",
+  "/solutions/graphic-solutions/page": "app/solutions/graphic-solutions/page.js",
+  "/solutions/page": "app/solutions/page.js",
+  "/solutions/power-solutions/page": "app/solutions/power-solutions/page.js",
+  "/solutions/smart-solutions/page": "app/solutions/smart-solutions/page.js",
+  "/solutions/strato-solutions/page": "app/solutions/strato-solutions/page.js"
+}

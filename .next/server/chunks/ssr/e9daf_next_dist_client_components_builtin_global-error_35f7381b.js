@@ -1,0 +1,3 @@
+module.exports=[27222,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(70782);a.n(d("[project]/Desktop/Techno-Solutions/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},14974,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(70782);a.n(d("[project]/Desktop/Techno-Solutions/node_modules/next/dist/client/components/builtin/global-error.js"))},99513,a=>{"use strict";a.i(27222);var b=a.i(14974);a.n(b)}];
+
+//# sourceMappingURL=e9daf_next_dist_client_components_builtin_global-error_35f7381b.js.map

@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about-us/page": "/about-us",
+  "/contact/page": "/contact",
+  "/page": "/",
+  "/projects/page": "/projects",
+  "/solutions/cyber-solutions/page": "/solutions/cyber-solutions",
+  "/solutions/graphic-solutions/page": "/solutions/graphic-solutions",
+  "/solutions/page": "/solutions",
+  "/solutions/power-solutions/page": "/solutions/power-solutions",
+  "/solutions/smart-solutions/page": "/solutions/smart-solutions",
+  "/solutions/strato-solutions/page": "/solutions/strato-solutions"
+}
